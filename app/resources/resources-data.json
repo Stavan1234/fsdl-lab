@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Ventilators",
+    "total": 156,
+    "available": 45,
+    "status": "Available",
+    "critical": false
+  },
+  {
+    "name": "ICU Beds",
+    "total": 342,
+    "available": 89,
+    "status": "Available",
+    "critical": false
+  },
+  {
+    "name": "Oxygen Cylinders",
+    "total": 1240,
+    "available": 340,
+    "status": "Available",
+    "critical": false
+  },
+  {
+    "name": "Testing Kits",
+    "total": 5890,
+    "available": 890,
+    "status": "Low Stock",
+    "critical": true
+  },
+  {
+    "name": "N95 Masks",
+    "total": 12400,
+    "available": 3400,
+    "status": "Available",
+    "critical": false
+  },
+  {
+    "name": "Ventilator Supplies",
+    "total": 450,
+    "available": 78,
+    "status": "Critical",
+    "critical": true
+  }
+]
